@@ -248,6 +248,19 @@
       <p class="text-ink/70 text-lg max-w-md">{{ $t.pricing.lead | safeHTML }}</p>
     </div>
 
+    {{ with $t.pricing.promo }}
+    <div id="promo-banner" data-end="{{ .end }}" class="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-3xl bg-ink text-cream px-6 py-5 sm:px-8 reveal">
+      <span class="self-start sm:self-auto shrink-0 px-3 py-1 rounded-full bg-blush text-ink text-xs font-semibold uppercase tracking-[0.2em]">{{ .badge }}</span>
+      <p class="leading-relaxed text-cream/85">{{ .text | safeHTML }}</p>
+    </div>
+    <script>
+      (function () {
+        var el = document.getElementById('promo-banner');
+        if (el && Date.now() > Date.parse(el.dataset.end)) el.remove();
+      })();
+    </script>
+    {{ end }}
+
     <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {{ range $t.pricing.passes }}
       <article class="relative flex flex-col rounded-3xl p-8 {{ if .featured }}bg-ink text-cream{{ else }}bg-cream ring-1 ring-ink/5{{ end }}">

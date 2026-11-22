@@ -108,6 +108,10 @@ pricing:
   provider: 'Service provider: Pure Shape Studio.'
   vat: 'Gross price in PLN, incl. 8% VAT'
   full: 'See full pricing on Fitssey'
+  promo:
+    end: '2026-11-29T23:59:59+01:00'
+    badge: 'Black Week'
+    text: 'Use code <strong>BLACKWEEK</strong> to get <strong>15% off</strong> all passes. The code is valid from 23 to 29&nbsp;November inclusive — enter it at checkout on Fitssey.'
   passes:
     - {name: 'Welcome Pass', tag: 'Mat · first visit', price: '39', desc: 'A trial entry to any group mat class (Pilates, Barre, Yoga and more).'}
     - {name: 'Welcome Pass', tag: 'Reformer · first visit', price: '69', desc: 'A trial entry to a group Balanced Body reformer class.', featured: true}

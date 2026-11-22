@@ -108,6 +108,10 @@ pricing:
   provider: 'Usługodawca: Pure Shape Studio.'
   vat: 'Cena brutto w PLN, zawiera 8% VAT'
   full: 'Zobacz pełny cennik w Fitssey'
+  promo:
+    end: '2026-11-29T23:59:59+01:00'
+    badge: 'Black Week'
+    text: 'Z&nbsp;kodem <strong>BLACKWEEK</strong> kupisz wszystkie karnety <strong>15% taniej</strong>. Kod działa od 23 do 29&nbsp;listopada włącznie — wpisz go przy zakupie w&nbsp;Fitssey.'
   passes:
     - {name: 'Welcome Pass', tag: 'Mata · na start', price: '39', desc: 'Próbne wejście na dowolne zajęcia grupowe na macie (Pilates, Barre, Joga i in.).'}
     - {name: 'Welcome Pass', tag: 'Reformer · na start', price: '69', desc: 'Próbne wejście na zajęcia grupowe na reformerze Balanced Body.', featured: true}
