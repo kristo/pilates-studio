@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on Total Training - Fitness &amp; Pilates Studio</title>
-    <link>https://fitness-total.training/tags/</link>
-    <description>Recent content in Tags on Total Training - Fitness &amp; Pilates Studio</description>
+    <title>Tags on Pure Shape Studio - Fitness &amp; Pilates Studio</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on Pure Shape Studio - Fitness &amp; Pilates Studio</description>
     <generator>Hugo</generator>
-    <language>pl-pl</language>
-    <atom:link href="https://fitness-total.training/tags/index.xml" rel="self" type="application/rss+xml" />
+    <language>pl-PL</language>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
