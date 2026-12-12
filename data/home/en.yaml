@@ -231,6 +231,11 @@ voucher:
   call: 'Call us'
   whatsapp_text: 'Hello%2C%20I%20would%20like%20to%20order%20a%20gift%20voucher.'
   note: 'You can also buy a voucher at the studio reception.'
+  xmas:
+    end: '2026-12-26T23:59:59+01:00'
+    hero: 'Christmas gift idea? <strong>Give a voucher</strong>'
+    badge: 'Christmas gift'
+    text: 'Looking for a gift that truly delights? Give someone special time for themselves — reformer, mat or personal training. Message us and we will prepare a voucher in festive style.'
 
 personal:
   eyebrow: 'One-to-one'

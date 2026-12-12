@@ -231,6 +231,11 @@ voucher:
   call: 'Zadzwoń'
   whatsapp_text: 'Dzie%C5%84%20dobry%2C%20chc%C4%99%20zam%C3%B3wi%C4%87%20voucher%20podarunkowy.'
   note: 'Voucher możesz też kupić na miejscu w&nbsp;recepcji studia.'
+  xmas:
+    end: '2026-12-26T23:59:59+01:00'
+    hero: 'Prezent pod choinkę? <strong>Podaruj voucher</strong>'
+    badge: 'Prezent na Święta'
+    text: 'Szukasz prezentu, który naprawdę cieszy? Podaruj bliskiej osobie czas dla siebie — zajęcia na reformerze, macie lub trening personalny. Napisz do nas, a&nbsp;przygotujemy voucher w&nbsp;świątecznej odsłonie.'
 
 personal:
   eyebrow: '1 na 1'
